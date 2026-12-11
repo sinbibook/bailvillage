@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-12-11T02:18:32.540586459Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-12-11T02:19:55.832682239Z",
     "templateType": "trip_l",
     "propertyId": "7cb08844-05d4-485e-86c1-a8afcfb74e14",
     "homepageId": "01a0aa0b-d06b-7aba-945d-466c46f4590c"
@@ -1229,8 +1229,8 @@
                     "blockId": "52b50a1e-7b82-45ca-b35e-f85005434aea"
                   },
                   {
-                    "id": "01a262db-d532-7017-9c1f-f9ecde384529",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/landing_logo/1796954903518-3lqlatzi6i.png",
+                    "id": "01a262e6-5a0e-7e49-9f16-6bf3fb57e2fe",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/landing_logo/1796955592890-04ke5rb16c.png",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
@@ -1274,6 +1274,7 @@
                 },
                 {
                   "order": 3,
+                  "domain": "yeoyustay.co.kr",
                   "images": [
                     {
                       "id": "01a262db-d5d4-7834-bc6c-33cf4ab936e8",
@@ -1285,7 +1286,8 @@
                     }
                   ],
                   "blockId": "ec5d83b7-a746-451c-a825-79d912be4c67",
-                  "propertyId": ""
+                  "propertyId": "ea7b4196-12d1-4bad-aa6a-8c7cc4ad69b3",
+                  "propertyName": "춘천 여유스테이펜션"
                 }
               ],
               "enabled": true
