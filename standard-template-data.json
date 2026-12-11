@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-11T03:20:30.078838721Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-11T03:21:54.907799930Z",
     "templateType": "trip_l",
     "propertyId": "7cb08844-05d4-485e-86c1-a8afcfb74e14",
     "homepageId": "01a0aa0b-d06b-7aba-945d-466c46f4590c"
@@ -1256,7 +1256,7 @@
                   "propertyName": "강촌 바일마을 애견 독채 풀빌라 펜션"
                 },
                 {
-                  "order": 3,
+                  "order": 1,
                   "domain": "ariastay.kr",
                   "images": [
                     {
@@ -1273,7 +1273,7 @@
                   "propertyName": "춘천 아리아 스테이 독채 펜션"
                 },
                 {
-                  "order": 1,
+                  "order": 3,
                   "domain": "yeoyustay.co.kr",
                   "images": [
                     {
