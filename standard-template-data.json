@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.9.0",
-    "generatedAt": "2026-12-11T03:21:54.907799930Z",
+    "version": "1.10.0",
+    "generatedAt": "2026-12-11T09:58:15.934163334Z",
     "templateType": "trip_l",
     "propertyId": "7cb08844-05d4-485e-86c1-a8afcfb74e14",
     "homepageId": "01a0aa0b-d06b-7aba-945d-466c46f4590c"
@@ -1335,7 +1335,7 @@
             ],
             "slider": false,
             "videos": [ ],
-            "enabled": true,
+            "enabled": false,
             "endDate": null,
             "sortOrder": 1,
             "startDate": null,
