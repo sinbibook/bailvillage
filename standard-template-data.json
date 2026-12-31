@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.16.0",
-    "generatedAt": "2026-12-31T06:47:35.414556426Z",
+    "version": "1.17.0",
+    "generatedAt": "2026-12-31T09:34:39.393086407Z",
     "templateType": "trip_l",
     "propertyId": "7cb08844-05d4-485e-86c1-a8afcfb74e14",
     "homepageId": "01a0aa0b-d06b-7aba-945d-466c46f4590c"
@@ -1442,8 +1442,8 @@
                 "title": "내가 머무는 공간",
                 "images": [
                   {
-                    "id": "01a2cacf-e7e7-7cdc-90fe-2034af391196",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/layout_map_about/1798698952297-z91pehtzs5.jpg",
+                    "id": "01a2cb73-8f72-7b5e-958f-9baaff7d6481",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/layout_map_about/1798709677560-aou1kub0u2.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
