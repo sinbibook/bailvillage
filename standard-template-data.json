@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.17.0",
-    "generatedAt": "2026-12-31T09:34:39.393086407Z",
+    "version": "1.18.0",
+    "generatedAt": "2026-12-31T11:01:18.105350266Z",
     "templateType": "trip_l",
     "propertyId": "7cb08844-05d4-485e-86c1-a8afcfb74e14",
     "homepageId": "01a0aa0b-d06b-7aba-945d-466c46f4590c"
@@ -1576,8 +1576,8 @@
             "title": "",
             "images": [
               {
-                "id": "01a0aa0b-edea-7180-9867-8bcd7de3f35e",
-                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/popup/1789559300044-a60fe8t224.jpg",
+                "id": "01a2cbc2-e055-70fa-b876-aeaf7637db0b",
+                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/popup/1798714874799-k767rwfhlj.webp",
                 "sortOrder": 0,
                 "description": "",
                 "isSelected": true,
@@ -1586,7 +1586,7 @@
             ],
             "slider": false,
             "videos": [ ],
-            "enabled": false,
+            "enabled": true,
             "endDate": null,
             "sortOrder": 0,
             "startDate": null,
@@ -1598,8 +1598,8 @@
             "title": "",
             "images": [
               {
-                "id": "01a1b032-1fc5-7505-bf72-f4aac7faa123",
-                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/popup/1793957436829-hrx3bsydo7.jpg",
+                "id": "01a2cbc2-dd7c-74bc-adb2-dbc990399dfd",
+                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a0aa0b-d06b-7aba-945d-466c46f4590c/popup/1798714874799-fw81kh5hrr.webp",
                 "sortOrder": 1,
                 "description": "",
                 "isSelected": true,
@@ -1608,7 +1608,7 @@
             ],
             "slider": false,
             "videos": [ ],
-            "enabled": false,
+            "enabled": true,
             "endDate": null,
             "sortOrder": 1,
             "startDate": null,
